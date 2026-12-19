@@ -27,7 +27,7 @@ test("removeTodo deletes the chosen task", () => {
 
 test("remainingCount counts only unfinished tasks", () => {
   const todos = [{ id: 1, text: "a", done: true }, { id: 2, text: "b", done: false }];
-  assert.equal(remainingCount(todos), 1);
+  assert.equal(remainingCount(todos);
 });
 
 test("functions do not mutate the original list", () => {
