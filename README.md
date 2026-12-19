@@ -56,3 +56,23 @@ The app is then available at http://localhost:8080. The container exposes port 8
 ## Branching
 
 `develop` is for integration and staging. `main` is production. Changes reach `main` through pull requests from `develop`.
+
+## Screenshots
+
+### Staging pipeline run (push to `develop`)
+`ci` and `deploy-staging` pass; `deploy-production` is skipped.
+
+![Staging pipeline run](screenshots/1-actions-staging-run.png)
+
+### Production site
+![Production site](screenshots/2-production-site.png)
+
+### Staging site
+![Staging site](screenshots/3-staging-site.png)
+
+### Pipeline failing correctly
+A deliberately broken test file makes `ci` fail on the lint step, and both deploy jobs are skipped.
+
+![Failed run summary](screenshots/4-failed-pr.png)
+![Failed lint step](screenshots/5-failed-step.png)
+![Pull request closed without merging](screenshots/6-pr-closed.png)
